@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Devengamiento por Mes</title>
+  <link rel="stylesheet" href="estilos.css">
+  
+</head>
+<body>
+  <h1>Cálculo de Intereses con penalidad</h1>
+  <div class="tab">
+    <label>Fecha de registro:</label>
+    <input type="date" id="fechaRegistro">
+
+    <label>Monto Bs:</label>
+    <input type="number" id="monto">
+
+    <label>Tasa anual (%):</label>
+    <input type="number" id="tasa">
+
+    <label>Tiempo (días):</label>
+    <input type="number" id="dias">
+
+    <label>Fecha de pago real (si hay demora):</label>
+    <input type="date" id="fechaPago">
+    <label>Tasa de mora anual (%):</label>
+    <input type="number" id="tasaMora">
+
+    <button onclick="calcular()">Calcular</button>
+    <button onclick="mostrarAsientos()">Ver Asientos</button>
+ 
+
+    <div id="resultado"></div>
+    <div id="asientos" style="display:none;"></div>
+  </div>
+
+  <!-- Modal Resumen -->
+  <div id="modalResumen">
+    <div class="modalContenido">
+      <h3>Resumen General</h3>
+      <div id="contenidoModal"></div>
+      <button onclick="cerrarModal()">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- Modal Asientos -->
+  <div id="modalAsientos">
+    <div class="modalContenido">
+      <h3>Asientos Contables</h3>
+      <div id="contenidoAsientos"></div>
+      <button onclick="cerrarAsientos()">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

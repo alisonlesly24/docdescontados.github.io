@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Devengamiento BISA</title>
+  <link rel="stylesheet" href="estilos.css">
+  <style>
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom right, #003366, #0266c4);
+      font-family: 'Segoe UI', sans-serif;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .contenedor {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      text-align: center;
+      width: 90%;
+      max-width: 600px;
+    }
+
+    .logo {
+      width: 180px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #FFD700;
+    }
+
+    .boton {
+      background-color: #FFD700;
+      color: #003366;
+      border: none;
+      padding: 15px 30px;
+      margin: 15px;
+      font-size: 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      width: 260px;
+      transition: transform 0.2s ease, background-color 0.3s ease;
+    }
+
+    .boton:hover {
+      background-color: #e6c200;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <!-- Logo Banco BISA -->
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO8QDqgoJUDlz6-INNSI8Yj2uXRIMdxDBFz27F96MeYwTAtSyu20EKsp58uf2h8mkH50Q&usqp=CAU" alt="Banco BISA" class="logo">
+
+    <h1>Sistema Documentos Descontados</h1>
+
+    <button class="boton" onclick="location.href='index2.html'">Interés sin penal</button>
+    <button class="boton" onclick="location.href='penalidad.html'">Interés con penal</button>
+  </div>
+
+  <footer>© Banco BISA · Sistema de cálculo contable</footer>
+</body>
+</html>

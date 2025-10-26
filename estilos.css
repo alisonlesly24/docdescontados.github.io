@@ -1,0 +1,123 @@
+
+
+body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom right, #003366, #0055a5);
+      font-family: 'Segoe UI', sans-serif;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .logo {
+      width: 180px;
+      margin: 30px auto 10px;
+    }
+
+    h1 {
+      font-size: 28px;
+      color: #FFD700;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .tab {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      width: 90%;
+      max-width: 600px;
+      margin-bottom: 40px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #FFD700;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 8px;
+      border: none;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #FFD700;
+      color: #003366;
+      border: none;
+      padding: 12px;
+      margin-top: 20px;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      width: 100%;
+      transition: transform 0.2s ease, background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #e6c200;
+      transform: scale(1.03);
+    }
+
+    #resultado, #asientos {
+      margin-top: 20px;
+      background-color: #ecf0f1;
+      color: #333;
+      padding: 15px;
+      border-radius: 10px;
+      font-size: 15px;
+    }
+
+    #modalResumen, #modalAsientos {
+      display: none;
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      z-index: 1000;
+    }
+
+    .modalContenido {
+      background: white;
+      padding: 25px;
+      max-width: 600px;
+      margin: 100px auto;
+      border-radius: 15px;
+      box-shadow: 0 0 15px #333;
+      overflow-y: auto;
+      max-height: 80vh;
+      color: #003366;
+    }
+
+    .modalContenido h3 {
+      color: #0055a5;
+    }
+
+    .modalContenido button {
+      background-color: #FFD700;
+      color: #003366;
+      border: none;
+      padding: 10px;
+      margin-top: 15px;
+      font-size: 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    footer {
+      margin-top: auto;
+      padding: 20px;
+      font-size: 14px;
+      color: #ccc;
+      text-align: center;
+    }
